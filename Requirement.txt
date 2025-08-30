@@ -1,0 +1,31 @@
+Splitwise app.
+
+
+
+objects -----
+1. user
+2. friends
+3. groups
+4. transcation
+
+
+
+UserController
+
+POST /users → create user
+
+PUT /users/{id} → edit user
+
+GroupController
+
+POST /groups → create group
+
+POST /groups/{groupId}/users/{userId} → add user
+
+DELETE /groups/{groupId}/users/{userId} → remove user
+
+TransactionController
+
+POST /transactions/individual → add transaction between two users
+
+POST /transactions/group/{groupId} → add transaction in group
